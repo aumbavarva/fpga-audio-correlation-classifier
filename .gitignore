@@ -1,20 +1,28 @@
-# Vivado and Xilinx tool-generated files
-.Xil/
+# Vivado generated files
 *.jou
 *.log
+*.str
 *.wdb
 *.vcd
-*.vpd
-*.fst
-xsim.dir/
+*.pb
+*.dcp
 *.bit
 *.bin
 *.ltx
-*.mcs
-*.prm
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.srcs/
 
-# Editor and operating-system files
+# MATLAB generated files
+*.asv
+*.mat~
+
+# OS/editor files
 .DS_Store
 Thumbs.db
-*.swp
-*.swo
+desktop.ini
+.vscode/
