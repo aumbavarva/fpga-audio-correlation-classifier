@@ -249,4 +249,4 @@ This project is released under the MIT License. See [`LICENSE`](LICENSE).
 
 ## Citation
 
-For academic or research use, cite this repository and refer to the project report in `documentation/ED311_Final_Report.pdf`.
+For academic or research use, cite this repository and refer to the project report in `documentation/FINAL REPORT.pdf`.
