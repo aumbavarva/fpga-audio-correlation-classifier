@@ -1,0 +1,20 @@
+# Vivado and Xilinx tool-generated files
+.Xil/
+*.jou
+*.log
+*.wdb
+*.vcd
+*.vpd
+*.fst
+xsim.dir/
+*.bit
+*.bin
+*.ltx
+*.mcs
+*.prm
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
